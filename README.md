@@ -2,13 +2,13 @@
 
 A simple Markdown blog built with [Astro](https://astro.build) and deployed to GitHub Pages.
 
-Live at **https://drewroen.github.io/drews-blog/**
+Live at **https://drews.blog**
 
 ## Development
 
 ```bash
 npm install
-npm run dev      # start the dev server at http://localhost:4321/drews-blog/
+npm run dev      # start the dev server at http://localhost:4321/
 npm run build    # build the static site to ./dist
 npm run preview  # preview the production build locally
 ```
@@ -35,29 +35,36 @@ Optional frontmatter fields:
 
 The filename becomes the URL slug, so `my-new-post.md` is served at `/blog/my-new-post/`.
 
-## Deployment
+## Deployment & custom domain
 
 Every push to `main` builds the site and deploys it to GitHub Pages via
 `.github/workflows/deploy.yml`. No manual build or deploy step is needed.
 
 In the GitHub repository settings, **Pages → Build and deployment → Source** is set to
-**GitHub Actions**.
+**GitHub Actions**, and the custom domain is **drews.blog**.
 
-## Changing the URL or using a custom domain
+The custom domain is configured in two places:
 
-The site URL and base path are set in `astro.config.mjs`:
+- `astro.config.mjs`: `site: 'https://drews.blog'` (no `base`, since it's a root domain)
+- `public/CNAME`: contains `drews.blog`
 
-```js
-export default defineConfig({
-  site: 'https://drewroen.github.io',
-  base: '/drews-blog',
-});
-```
+### DNS records (Porkbun)
 
-- **Repo renamed** to something other than `drews-blog`: update `base` to `'/<new-repo-name>'`.
-- **Renamed to `Drewroen.github.io`** (a user site): set `site: 'https://drewroen.github.io'` and remove `base`.
-- **Custom domain** (e.g. `blog.example.com`): set `site: 'https://blog.example.com'`, set `base: '/'` (or remove it),
-  and add a `CNAME` file containing `blog.example.com` to `public/`.
+The apex domain `drews.blog` needs GitHub Pages' A/AAAA records:
+
+| Type | Name | Value |
+| --- | --- | --- |
+| A | `@` (blank) | `185.199.108.153` |
+| A | `@` (blank) | `185.199.109.153` |
+| A | `@` (blank) | `185.199.110.153` |
+| A | `@` (blank) | `185.199.111.153` |
+| AAAA | `@` (blank) | `2606:50c0:8000::153` |
+| AAAA | `@` (blank) | `2606:50c0:8001::153` |
+| AAAA | `@` (blank) | `2606:50c0:8002::153` |
+| AAAA | `@` (blank) | `2606:50c0:8003::153` |
+| CNAME | `www` | `Drewroen.github.io` |
+
+After DNS propagates, GitHub automatically issues an HTTPS certificate for the domain.
 
 ## Project structure
 
