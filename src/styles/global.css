@@ -72,6 +72,10 @@ main.container {
   padding-bottom: 4rem;
 }
 
+main.container.flush-top {
+  padding-top: 0;
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;
