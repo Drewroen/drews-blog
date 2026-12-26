@@ -35,6 +35,19 @@ Optional frontmatter fields:
 
 The filename becomes the URL slug, so `my-new-post.md` is served at `/blog/my-new-post/`.
 
+## Publishing from Obsidian
+
+Open `src/content/blog` in Obsidian (as a vault, or add the folder to an existing vault) and
+write posts there — the markdown files land directly in the repo. `.obsidian/` is gitignored.
+
+Desktop: run `scripts/publish.sh "Post title"` — it commits changes under `src/content/blog`,
+opens a PR, and squash-merges it; the Pages deploy then runs on its own.
+
+Mobile: the **Obsidian Git** plugin can auto-commit and push to `main` on an interval
+(needs the vault to be a git clone on the phone and a GitHub token with write access).
+Direct pushes to `main` are allowed on this repo and trigger the deploy workflow, so no
+PR step is involved.
+
 ## Deployment & custom domain
 
 Every push to `main` builds the site and deploys it to GitHub Pages via
