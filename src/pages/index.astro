@@ -8,10 +8,6 @@ const posts = (await getCollection('blog', isPublished)).sort(sortByDateDesc);
 ---
 
 <BaseLayout title="Drew's Blog" canonicalPath="/">
-  <section class="hero">
-    <h1>Drew's Blog</h1>
-  </section>
-
   <section>
     <PostList posts={posts} />
   </section>
