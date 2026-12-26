@@ -28,7 +28,7 @@ const { title, description, pubDate, updatedDate, tags } = post.data;
 >
   <article>
     <header class="post-header">
-      <a class="back-link" href={href('/blog/')}>← All posts</a>
+      <a class="back-link" href={href('/')}>← All posts</a>
       <h1>{title}</h1>
       <p class="post-meta">
         <time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time>
