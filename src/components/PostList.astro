@@ -18,23 +18,23 @@ const { posts, emptyMessage = 'No posts yet.' } = Astro.props;
     <ul class="post-list">
       {posts.map((post) => (
         <li class="post-card">
-          <div class="post-card-meta">
-            <time datetime={post.data.pubDate.toISOString()}>
-              {formatDate(post.data.pubDate)}
-            </time>
-            {post.data.draft && <span class="draft-badge">Draft</span>}
-          </div>
-          <h2>
-            <a href={href(`/blog/${post.id}/`)}>{post.data.title}</a>
-          </h2>
-          <p class="post-card-description">{post.data.description}</p>
-          {post.data.tags.length > 0 && (
-            <ul class="tags" aria-label="Tags">
-              {post.data.tags.map((tag) => (
-                <li>{tag}</li>
-              ))}
-            </ul>
-          )}
+          <a class="post-card-link" href={href(`/blog/${post.id}/`)}>
+            <div class="post-card-meta">
+              <time datetime={post.data.pubDate.toISOString()}>
+                {formatDate(post.data.pubDate)}
+              </time>
+              {post.data.draft && <span class="draft-badge">Draft</span>}
+            </div>
+            <h2>{post.data.title}</h2>
+            <p class="post-card-description">{post.data.description}</p>
+            {post.data.tags.length > 0 && (
+              <ul class="tags" aria-label="Tags">
+                {post.data.tags.map((tag) => (
+                  <li>{tag}</li>
+                ))}
+              </ul>
+            )}
+          </a>
         </li>
       ))}
     </ul>
