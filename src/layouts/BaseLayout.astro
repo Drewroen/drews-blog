@@ -10,7 +10,7 @@ interface Props {
 
 const {
   title,
-  description = "Notes, projects, and things I'm learning.",
+  description = '',
   canonicalPath,
 } = Astro.props;
 
@@ -25,12 +25,12 @@ const year = new Date().getFullYear();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
-    <meta name="description" content={description} />
+    {description && <meta name="description" content={description} />}
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
     <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
     <link rel="icon" href={href('/favicon.ico')} sizes="any" />
     <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
+    {description && <meta property="og:description" content={description} />}
     <meta property="og:type" content="website" />
     {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
     <meta name="twitter:card" content="summary" />
