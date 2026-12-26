@@ -7,7 +7,7 @@ import { isPublished, sortByDateDesc } from '../utils/posts';
 const posts = (await getCollection('blog', isPublished)).sort(sortByDateDesc);
 ---
 
-<BaseLayout title="Drew's Blog" canonicalPath="/">
+<BaseLayout title="Drew's Blog" canonicalPath="/" flushTop>
   <section>
     <PostList posts={posts} />
   </section>
