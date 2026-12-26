@@ -1,16 +1,30 @@
 ---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostList from '../components/PostList.astro';
+import { isPublished, sortByDateDesc } from '../utils/posts';
+import { href } from '../utils/site';
+
+const allPosts = (await getCollection('blog', isPublished)).sort(sortByDateDesc);
+const recentPosts = allPosts.slice(0, 5);
+const hasMorePosts = allPosts.length > recentPosts.length;
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Drew's Blog"
+  description="Notes, projects, and things I'm learning."
+  canonicalPath="/"
+>
+  <section class="hero">
+    <h1>Drew's Blog</h1>
+    <p>Notes, projects, and things I'm learning.</p>
+  </section>
+
+  <section aria-labelledby="recent-posts">
+    <div class="section-heading">
+      <h2 id="recent-posts">Recent posts</h2>
+      {hasMorePosts && <a href={href('/blog/')}>All posts →</a>}
+    </div>
+    <PostList posts={recentPosts} />
+  </section>
+</BaseLayout>

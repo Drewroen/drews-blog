@@ -1,0 +1,61 @@
+---
+import '../styles/global.css';
+import { absoluteUrl, href } from '../utils/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+}
+
+const {
+  title,
+  description = "Notes, projects, and things I'm learning.",
+  canonicalPath,
+} = Astro.props;
+
+const canonicalUrl = canonicalPath ? absoluteUrl(canonicalPath) : undefined;
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    <link rel="icon" type="image/svg+xml" href={href('/favicon.svg')} />
+    <link rel="icon" href={href('/favicon.ico')} sizes="any" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <meta name="twitter:card" content="summary" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-title" href={href('/')}>Drew's Blog</a>
+        <nav aria-label="Main">
+          <a href={href('/')}>Home</a>
+          <a href={href('/blog/')}>Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© {year} Drew</p>
+        <p>Built with <a href="https://astro.build">Astro</a> · Hosted on GitHub Pages</p>
+      </div>
+    </footer>
+  </body>
+</html>
