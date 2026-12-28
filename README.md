@@ -40,6 +40,11 @@ The filename becomes the URL slug, so `my-new-post.md` is served at `/blog/my-ne
 Open `src/content/blog` in Obsidian (as a vault, or add the folder to an existing vault) and
 write posts there — the markdown files land directly in the repo. `.obsidian/` is gitignored.
 
+New posts: enable the core **Templates** plugin, set its template folder to `templates` and its
+date format to `YYYY-MM-DD`, then run "Templates: Insert template" in a new note inside
+`src/content/blog/` to fill in the frontmatter (`{{title}}` and `{{date}}` are substituted by
+Obsidian). The template is `templates/post.md`.
+
 Desktop: run `scripts/publish.sh "Post title"` — it commits changes under `src/content/blog`,
 opens a PR, and squash-merges it; the Pages deploy then runs on its own.
 
