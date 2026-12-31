@@ -17,20 +17,22 @@ First, a quick list of what went well!
 * 2900 miles run
 * 2000 miles biked
 
-To go over the positives, I’m beyond excited and proud of the 3k effort. My athletic.net profile now shows years 2016, 2017, 2018, and 2026, which needs no further comment. I was very nervous about trying a track season, but given the abundance of D3 schools in Iowa, getting to a couple of meets was not particularly hard. It was guaranteed at each meet at least one kid in my heat would ask “how old ARE you?” but that comes with the territory. I would like to try this again in 2027, although we will see where my fitness is.
+To go over the positives, I’m beyond excited and proud of the 3k effort. My athletic.net profile now shows years 2016, 2017, 2018, and 2026, which needs no further comment. I was very nervous about trying a track season, but given the abundance of D3 schools in Iowa, getting to a couple of meets was not particularly hard. It was guaranteed at each meet at least one kid in my heat would ask “how old ARE you?” but that comes with the territory. I would like to give track another shot in 2027, assuming my fitness is in an okay spot.
 
-I’m also quite happy to have gotten back into 16:XX territory, even if just for one race. I’m hoping 2027 brings more frequent sub-17 5K’s. With that said, I’m glad I’ve become exceptionally consistent at running 17:XX.
+I’m also quite happy to have gotten back into 16:XX territory, even if just for one race. I’m hoping 2027 brings more frequent sub-17 5K’s. With that said, I’m glad I’ve become exceptionally consistent at running 17:XX. Constantly pushing up my floor is a good thing to focus on in periods where you aren’t hitting new PRs.
 
 In the moment I was not amped about my half marathon PR (I really cannot figure out how to run a half marathon) but in retrospect it was a hot day and a PR against a race from 2017 in perfect conditions. I will give the half another shot in 2027 for sure.
 
-2900 miles is about 8 miles a day. Solid numbers that I’d be crazy to complain about, especially given a couple of injuries. I’m glad I learned the art of cycling in 2023 that makes those injury cycles much easier to mentally handle.
+2900 miles of running for the year is just under 8 miles a day. Those are solid numbers that I’m honestly surprised I hit, especially given a couple of injuries. I’m glad I learned the art of cycling in 2023 that makes those injury cycles much easier to mentally handle. Cycling is not running, but it is still very fun and a refreshing change of pace.
 
 Now to the second part, the negatives. Many of these are high-level.
 * Two injuries (calf strain in March, hip tendonitis in September)
 * Mental block over the spring and summer
 * Not my best showing at Chicago
 
-This is a pretty short list, and that’s a good thing. I listed them in priority order. I believe my injuries came down to three things. First, the Adel Sweet Corn Festival placed a curse upon me, meaning I should avoid this race at all costs. Second, both injuries came after a string of workouts where I pushed too hard or ramped up too quickly. Third, my prehab has been essentially nonexistent. I will cover how I’ll fix this in a future post where I talk about my 2027 goals.
+This is a pretty short list, and that’s a good thing; I didn’t really have much to be sad about this year in the world of running. I listed the negatives in priority order.
+
+I believe my injuries came down to three things. First, the Adel Sweet Corn Festival placed a curse upon me, meaning I should avoid this race at all costs. Second, both injuries came after a string of workouts where I pushed too hard or ramped up too quickly. Third, my prehab has been essentially nonexistent. I will cover how I’ll fix this in a future post where I talk about my 2027 goals.
 
 My mental block came from a couple of things, in my opinion.
 
@@ -40,7 +42,7 @@ Of course, this makes a ton of sense. I’m (excitedly) right around my PR times
 
 The second piece I noticed is that I found bits of negative self-talk talk creep in around the middle of the year. In college I was terrible at allowing negative thoughts to stew, and the last 5 years it has been an uphill battle to stay positive and keep negative thoughts from wasting energy. It is inevitable that it will happen sometimes, so catching it and correcting it as early as possible is the best outcome for me. I think I’ve done a good job at that.
 
-Chicago not being the best race was the lowest priority for me. It was unfortunate but I’m very happy with many of the outcomes from that training block.
+Chicago not being the best race was the lowest priority for me. It was not an ideal day but I’m very happy with many of the outcomes from that training block.
 
 I was injured for 60% of my training block. I crushed a lot of bike workouts and biked about 285-300 miles per week on Zwift. That kept me aerobically fit, but on race day the legs were not ready for 26 miles of running. It was a unique feeling to be ready to keep rolling aerobically, but have my legs lock up due to such few miles. Still, it was so much fun and I’ll have to go back and try Chicago another time.
 
