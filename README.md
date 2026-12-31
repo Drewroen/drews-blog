@@ -33,7 +33,7 @@ Optional frontmatter fields:
 - `updatedDate` — date the post was last updated
 - `draft: true` — visible in `npm run dev`, hidden in production builds
 
-The filename becomes the URL slug, so `my-new-post.md` is served at `/blog/my-new-post/`.
+The filename becomes the URL slug, so `my-new-post.md` is served at `/my-new-post/`.
 
 ## Publishing from Obsidian
 
@@ -94,7 +94,7 @@ After DNS propagates, GitHub automatically issues an HTTPS certificate for the d
 │   ├── content/blog/              # Markdown posts
 │   ├── content.config.ts          # blog collection schema
 │   ├── layouts/BaseLayout.astro   # shared HTML shell
-│   ├── pages/                     # routes: / (post list), /blog/[slug]/, 404
+│   ├── pages/                     # routes: / (post list), /[slug]/, 404
 │   ├── styles/global.css          # site styles (light & dark mode)
 │   └── utils/                     # date, URL, and post helpers
 └── astro.config.mjs               # Astro configuration

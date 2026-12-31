@@ -1,8 +1,8 @@
 ---
 import { getCollection, render } from 'astro:content';
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { formatDate, isPublished, type Post } from '../../utils/posts';
-import { href } from '../../utils/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { formatDate, isPublished, type Post } from '../utils/posts';
+import { href } from '../utils/site';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', isPublished);
@@ -24,7 +24,7 @@ const { title, description, pubDate, updatedDate, tags } = post.data;
 <BaseLayout
   title={`${title} | Drew's Blog`}
   description={description}
-  canonicalPath={`/blog/${post.id}/`}
+  canonicalPath={`/${post.id}/`}
 >
   <article>
     <header class="post-header">
