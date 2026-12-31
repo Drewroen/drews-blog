@@ -1,7 +1,7 @@
 ---
 title: A reflection on my 2026 running
 description: It was good
-pubDate: 2026-12-29
+pubDate: 2026-12-31
 tags:
   - me
   - running
