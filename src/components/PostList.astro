@@ -18,7 +18,7 @@ const { posts, emptyMessage = 'No posts yet.' } = Astro.props;
     <ul class="post-list">
       {posts.map((post) => (
         <li class="post-card">
-          <a class="post-card-link" href={href(`/blog/${post.id}/`)}>
+          <a class="post-card-link" href={href(`/${post.id}/`)}>
             <div class="post-card-meta">
               <time datetime={post.data.pubDate.toISOString()}>
                 {formatDate(post.data.pubDate)}
